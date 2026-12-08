@@ -29,6 +29,8 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TEST_RUN: ${{ inputs.test }}
           TZ: Europe/Amsterdam              # times in Dutch time
+          CITIES: "Delft"
+          DIRECT_OFFER_CITIES: "Delft,Den Haag"
         run: |
           if [ "$TEST_RUN" = "true" ]; then
             python3 roommatch_watcher.py --test
